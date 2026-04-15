@@ -12,8 +12,8 @@
 #include <WebServer.h>
 #include <time.h>
 
-const char* ssid = "Sakaran_Jio_4G";     // <-- change
-const char* password = "Sankaran123#";  // <-- change
+const char* ssid = "YOUR_WIFI_USERNAME";     // <-- change
+const char* password = "YOUR_WIFI_PASSWORD";  // <-- change
 
 #define SCREEN_WIDTH  128
 #define SCREEN_HEIGHT  64
